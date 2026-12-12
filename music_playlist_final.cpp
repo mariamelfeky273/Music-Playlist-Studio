@@ -58,11 +58,8 @@ int readInt() {
             return -1;
 
         x = x * 10 + (s[i] - '0');//بيتحول int
-        //x=0+1 x=1
-        // 10+2=12 x=12
-        //120+ 3= 123
-        //x=123
-    }
+
+    } 
     return x;
 }
 
@@ -75,7 +72,7 @@ int readId() {
         return 0;
     }
     return id;
-}
+} 
 
 // reads text and keeps asking until the user enters something returns false if the input ends
 
@@ -92,7 +89,6 @@ bool readText(string prompt, string& out) {//check text not empty
         return true;
     }
 }
-
 
 // ⊹₊ ˚‧︵‿₊୨ ᰔ ୧₊‿︵‧ ˚ ₊⊹PRINT A TRACK⊹₊ ˚‧︵‿₊୨ ᰔ ୧₊‿︵‧ ˚ ₊⊹
 
