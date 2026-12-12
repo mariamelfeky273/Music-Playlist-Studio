@@ -1030,7 +1030,7 @@ int main() {
             break;
 
         if (choice == -1) {
-            cout << "Invalid input. Please enter a number." << endl;
+            cout << "Invalid input. Please try again" << endl;
             continue;
         }
 
