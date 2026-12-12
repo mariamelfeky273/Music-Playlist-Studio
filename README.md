@@ -57,3 +57,5 @@ run the code in a c++ compiler like `VScode` or online c++ compiler
 ### important notes
  - the queue takes up to only 100 tracks 
  - history only show last 10 tracks
+ - the id has to be max 9 numbers  
+
