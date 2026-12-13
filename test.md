@@ -1,7 +1,5 @@
 # Test Cases: Music Playlist Studio
 
-Run the tests in order, in one session. Each test depends on the ones before it.
-
 | # | Feature | Input (one value per line) | Expected result | Pass/Fail |
 |---|---|---|---|---|
 | 1 | Display empty playlist | 6 | playlist is empty. | Pass |
